@@ -1,5 +1,5 @@
 {
-    "version": "0.1.17-beta.1",
+    "version": "0.1.17-beta.2",
     "description": "Local AI runtime: runs GGUF models with llama.cpp and serves an OpenAI-compatible API at http://localhost:8765/v1, from the notification area.",
     "homepage": "https://github.com/ipsupport-llc/llmtray-windows",
     "license": "Apache-2.0",
@@ -9,12 +9,12 @@
     ],
     "architecture": {
         "64bit": {
-            "url": "https://github.com/ipsupport-llc/llmtray-windows/releases/download/v0.1.17-beta.1/LLMTray-0.1.17-beta.1-x64-portable.zip",
-            "hash": "61e4d285bfe06b86419e306418d2d53d448016ce2ea6da19c7a2ee0716fd0a1d"
+            "url": "https://github.com/ipsupport-llc/llmtray-windows/releases/download/v0.1.17-beta.2/LLMTray-0.1.17-beta.2-x64-portable.zip",
+            "hash": "5a5cd176860d58ae08f2c11e61184acff8df1b55d855290b63c3accb029ed8c2"
         },
         "arm64": {
-            "url": "https://github.com/ipsupport-llc/llmtray-windows/releases/download/v0.1.17-beta.1/LLMTray-0.1.17-beta.1-ARM64-portable.zip",
-            "hash": "9a15a662474bda294433abe32fc66edece1e26fe2dc366ca978de08e357fa1f9"
+            "url": "https://github.com/ipsupport-llc/llmtray-windows/releases/download/v0.1.17-beta.2/LLMTray-0.1.17-beta.2-ARM64-portable.zip",
+            "hash": "5331cd20fbeb0fdf6f99ce8d8417e755c58e2dbb9406deab06ed45dec844a1c7"
         }
     },
     "extract_dir": "LLMTray",
