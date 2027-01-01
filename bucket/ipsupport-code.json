@@ -1,5 +1,5 @@
 {
-    "version": "0.81.0",
+    "version": "0.81.1",
     "description": "Local coding agent for LM Studio and other OpenAI-compatible servers.",
     "homepage": "https://github.com/ipsupport-llc/ipsupport-code",
     "license": "MIT",
@@ -9,12 +9,12 @@
     ],
     "architecture": {
         "64bit": {
-            "url": "https://github.com/ipsupport-llc/ipsupport-code/releases/download/v0.81.0/ipsupport-code_v0.81.0_windows-amd64.zip",
-            "hash": "df79599a292b838e5b8b58cefaa7a741e1935079830e9295fc38e2ec33deb49c"
+            "url": "https://github.com/ipsupport-llc/ipsupport-code/releases/download/v0.81.1/ipsupport-code_v0.81.1_windows-amd64.zip",
+            "hash": "6e1c6922962db7d49797f73cb376bcf3de2b35eb521b5f68e97bc6a377e23788"
         },
         "arm64": {
-            "url": "https://github.com/ipsupport-llc/ipsupport-code/releases/download/v0.81.0/ipsupport-code_v0.81.0_windows-arm64.zip",
-            "hash": "156bf218a08917f3c4d0a384b26aa0d44ae3e746a59b409d89f5b19aa1373929"
+            "url": "https://github.com/ipsupport-llc/ipsupport-code/releases/download/v0.81.1/ipsupport-code_v0.81.1_windows-arm64.zip",
+            "hash": "fe8a09a35f2b5b6bfc370429012e84e87baa363985dae3e645c055fc1ba8c527"
         }
     },
     "bin": [
